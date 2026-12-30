@@ -8,4 +8,19 @@ float = 3.14
 # " : 더블쿼터
 # { : 브라켓(코드블록)
 # ` : 백틱
-print('int : {int}')
+print(f'int : {int}') # f-string : 문자열의 {} 안에 변수를 표현할수 있다.
+print(f'float:{float}')
+
+# 문자열
+# ' " { ( [ 모두 열고 닫은 다음에 무엇을 하자
+name = 'kim ji-hoon' # 싱글쿼터(특정 언어에서는 싱글쿼터는 문자로 취급하지 않는다.)
+content = "my content" # 더블쿼터
+
+# 여러줄 문자열(multi string) ''' 이나 """
+multi = '''이것은 여러줄 문자열 입니다.
+두번째 라인 입니다.
+끝'''
+
+print(f'name:{name}')
+print(f'content:{content}')
+print(f'multi:{multi}') # 내가 만든 변수나 함수도 자동완성 가능
