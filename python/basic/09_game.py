@@ -16,7 +16,7 @@ while True:
     guess = int(input('내가 생각한 숫자는 무엇일까요?'))
     try_cnt = try_cnt + 1 # 물어봄과 동시에 횟수 증가
     
-    if guess < 0 or guess > 32: # 범위에 맞지 않는 입력값
+    if guess < 1 or guess > 32: # 범위에 맞지 않는 입력값
         try_cnt = try_cnt - 1 # 횟수 차감
         print(f'1~31 사이의 숫자를 넣어주세요!')
         continue # 다음 내용 실행하지 않고 while 로 되돌아감
