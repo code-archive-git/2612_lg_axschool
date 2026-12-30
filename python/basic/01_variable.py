@@ -24,3 +24,8 @@ multi = '''이것은 여러줄 문자열 입니다.
 print(f'name:{name}')
 print(f'content:{content}')
 print(f'multi:{multi}') # 내가 만든 변수나 함수도 자동완성 가능
+
+# 부울값(참거짓,boolean)
+# | vertical bar(or 를 뜻함), pipeline(앞에서 나온 데이터를 뒤로 넘김)
+bool = True # True | False
+print(f'bool : {bool}')
