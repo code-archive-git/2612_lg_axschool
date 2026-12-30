@@ -27,9 +27,20 @@ print(f'shop_list 의 2번인덱스 : {shop_list[2]}') # carrot
 print(a[len(a)-1]) # 일반적인 방식
 print(a[-1]) # python 만의 방식
 
+# 컴퓨터가 문자를 어떻게 인식하나? 아스키코드(ASCII)
 # 정렬
+# 오름차순 ^
+# 내림차순 v
 shop_list.sort() # 오름차순
 print(f'shop_list : {shop_list}')
 
 shop_list.sort(reverse=True) # 내림차순
 print(f'shop_list : {shop_list}')
+
+# 리스트 값 수정 - 특정 인덱스에 수정하고싶은 값을 대입
+a[2] = 'c'
+print(a)
+
+# 리스트 삭제
+del a[1] # 1번 인덱스의 요소 삭제
+print(a) # 삭제된 요소 인덱스로 한칸씩 이동
