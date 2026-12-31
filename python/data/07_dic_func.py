@@ -28,3 +28,12 @@ for v in dic.values():
 # list 로 만들기
 print(list(dic.values()))
 print('='*100)
+
+# 3. dic.items() : key, value 를 한 쌍으로 가져온다.
+print(dic.items()) # key 와 value 는 tuple 로 묶어놨다.
+print(list(dic.items()))
+
+# dic 에서 특정 값 꺼내기
+print(dic.get('name'))
+
+# 문제1. dic 안에 있는 모든 키:값을 출력해 보자
