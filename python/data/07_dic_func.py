@@ -37,3 +37,18 @@ print(list(dic.items()))
 print(dic.get('name'))
 
 # 문제1. dic 안에 있는 모든 키:값을 출력해 보자
+# for item in dic.items(): # 키: 값을 한 쌍으로 가져와서
+#     print(f'{item[0]}:{item[1]}') #각각([0],[1]) 불러온다.
+    
+# for k,v in dic.items():
+#     print(f'{k}:{v}')
+
+print('\r\n')
+for k in dic.keys(): # 키를 먼저 구하고
+    print(f'{k}:{dic.get(k)}') # 키에 해당하는 값을 구한다.
+    
+# 문제 2. 90점 이상인 사람의 이름 출력
+members = {
+    'kim':63, 'lee':88, 'park':97, "gang":77, "hwang":100, "ga":65,
+    "na":92, "la":90, "wang":100, "gu":79
+}
