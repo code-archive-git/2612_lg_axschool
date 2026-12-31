@@ -30,5 +30,28 @@ print('\r\n')
 # set 에서 값 하나씩 빼기
 for s in s1: # set 은 순서가 없으므로 탐색이 안된다. 대신 하나씩 뺄 수 있다.
     print(s)
-    
-# pop() 으로도 하나씩 뺴는게 가능
+
+print('\r\n')
+# pop() 으로도 하나씩 빼는게 가능 - 원본을 훼손
+print(f'pop : {s1.pop()}')
+print(s1)
+print(f'pop : {s1.pop()}')
+print(s1)
+print(f'pop : {s1.pop()}')
+print(s1)
+
+# set 을 하나씩 뺄 수 있는 형태로 변환
+# 1. list() 또는 sorted()
+str = set('hellopython')
+print(str) # {'n', 'h', 'p', 'l', 'y', 'e', 't', 'H', 'o'}
+print(f'list : {list(str)}') # ['h', 'o', 't', 'l', 'p', 'n', 'e', 'y']
+print(f'sorted : {sorted(str)}') # ['e', 'h', 'l', 'n', 'o', 'p', 't', 'y']
+
+print('\r\n')
+n = {1,2,3}
+it = iter(n) # 하나씩 꺼낼수 있는 객체로 변환, next()로 꺼내온다.
+print(next(it)) # 1
+print(next(it)) # 2
+print(next(it)) # 3
+print(next(it)) # StopIteration 발생
+
