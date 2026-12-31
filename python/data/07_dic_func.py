@@ -52,3 +52,14 @@ members = {
     'kim':63, 'lee':88, 'park':97, "gang":77, "hwang":100, "ga":65,
     "na":92, "la":90, "wang":100, "gu":79
 }
+
+# 1. 값을 구해서, 그 값의 키를 찾는? members.values()
+# 2. 각 키마다 값을 구해서 그 값이 90보다 크면 키를 출력
+# keys()
+for k in members.keys(): # 키만 모아서 하나씩 뺀 다음
+    val = members.get(k) # 키에 해당하는 값을 val 에 담는다.
+    if val >= 90: # 그 값이 90보다 크거나 같다면...
+        print(f'{k} - {val}') # 출력
+
+
+# items()
