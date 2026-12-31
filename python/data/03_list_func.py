@@ -34,3 +34,11 @@ print(arr)
 
 print(f'pop={arr.pop()}')
 print(arr)
+
+# 리스트 확장 (arr+b)
+#arr.extend(b)
+# -> None : 이 함수 사용시 아무것도 반환하지 않는다.
+# 이렇게 데이터에 변화를 주는데 반환하지 않는것은 원본을 건드린다는 뜻
+c = arr + b # 이렇게 수행후 새로운 무언가가 나온경우 원본을 건드리지 않은것
+print(c)
+print(arr)
