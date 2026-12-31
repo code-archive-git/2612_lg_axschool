@@ -66,3 +66,18 @@ print('\r\n')
 for item in members.items(): #  키와 값을 각각 보낸다.
     if item[1] >= 90:
         print(item[0])
+        
+        
+# 특정 키가 해당 dict 에 있는지 확인
+print(f'dic 안에는 name 이라는 키가 존재하는가? {'name' in dic}')
+print(f'dic 안에는 nick 이라는 키가 존재하는가? {'nick' in dic}')
+print('\r\n')
+
+# 이미 있는 키면 수정, 없으면 추가
+print(dic)
+dic.update({'name':'홍길동','age':30,'married':False})
+print(dic)
+
+# dict 를 깔끔하게 비우는 기능
+dic.clear()
+print(f'dic={dic}')
