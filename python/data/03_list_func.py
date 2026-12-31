@@ -8,4 +8,13 @@ print(f'2번부터 b 를 찾아라 : {arr.index('b',2)}')
 # print(f'9번부터 b 를 찾아라 : {arr.index('b',9)}') # index 는 찾는 값이 없으면 에러 발생
 
 # 문제 1
-b = [3,4,1,2,3,4,5,6,1,2,3,2]
+b = [3,4,1,2,3,4,5,6,1,2,3,2] # 모든 3을 찾아내세요
+idx = 0
+cnt = 0
+while True:
+    idx = b.index(3,idx)
+    print(f'3 의 위치 : {idx}')
+    idx += 1 # idx = idx + 1
+    cnt += 1
+    if cnt == b.count(3): # 찾은 갯수가 찾으려는 3의 갯수와 일치하면
+        break # 그만찾고 빠져나와라
