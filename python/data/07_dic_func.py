@@ -61,5 +61,8 @@ for k in members.keys(): # 키만 모아서 하나씩 뺀 다음
     if val >= 90: # 그 값이 90보다 크거나 같다면...
         print(f'{k} - {val}') # 출력
 
-
+print('\r\n')
 # items()
+for item in members.items(): #  키와 값을 각각 보낸다.
+    if item[1] >= 90:
+        print(item[0])
