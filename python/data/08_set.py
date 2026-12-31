@@ -53,5 +53,23 @@ it = iter(n) # 하나씩 꺼낼수 있는 객체로 변환, next()로 꺼내온�
 print(next(it)) # 1
 print(next(it)) # 2
 print(next(it)) # 3
-print(next(it)) # StopIteration 발생
+# print(next(it)) # StopIteration 발생
 
+# 하나씩 넣기
+print('\r\n')
+n.add(4)
+print(n)
+
+# 여러개 넣기
+n.update([80,90,99])
+print(n)
+
+# 특정값 제거
+n.remove(80)
+n.remove(90)
+n.remove(99)
+print(n)
+
+# 비우기
+n.clear()
+print(n)
